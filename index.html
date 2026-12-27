@@ -516,7 +516,20 @@
 
 <section id="lab">
   <h2>Home Lab</h2>
-  <p class="sec-intro">A working lab I designed, installed, and administer at home — built November 2026 and expanded through December 22, 2026 as coursework progresses. This is where class labs turn into hands-on practice.</p>
+  <p class="sec-intro">A working lab I designed, installed, and administer at home — built November 2026 and expanded through December 26, 2026 as coursework progresses. This is where class labs turn into hands-on practice.</p>
+
+  <div class="card lab-card lab-status">
+    <div style="display:flex;justify-content:space-between;gap:10px;align-items:flex-start;flex-wrap:wrap"><h3>Lab Status — December 24–26, 2026</h3><span class="status status-live">● Running &amp; verified</span></div>
+    <p><strong style="color:var(--ink)">TrueNAS NAS built and running.</strong> I built a TrueNAS SCALE NAS in a 3U rack chassis from a donor mini-PC board — separate boot SSD, main and backup pools, SMB file sharing, daily snapshots, and replication between pools, with a downloaded configuration backup. Front-panel LED and fans are working; power button and front USB are still on my list.</p>
+    <p style="margin-top:12px"><strong style="color:var(--ink)">Active Directory lab rebuilt.</strong> After the original domain controller and workstation VMs were lost during the NAS drive build, I rebuilt both from evaluation ISOs — new forest, DHCP authorized, workstation domain-joined — and saved snapshots of both.</p>
+    <p style="margin-top:12px"><strong style="color:var(--ink)">pfSense autostart verified.</strong> The pfSense VM now lives on the lab drive and starts headless at Windows logon via a scheduled task, verified after a reboot.</p>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:14px">
+      <figure style="margin:0"><img src="images/rack-nas.jpg" alt="Home lab rack with the TrueNAS NAS chassis above Cisco switches" style="width:100%;border-radius:10px"><figcaption style="font-size:.85rem;margin-top:6px">The rack: TrueNAS NAS chassis over Cisco switches.</figcaption></figure>
+      <figure style="margin:0"><img src="images/rack-drawer-open.jpg" alt="Rack drawer open showing the mini PC above the NAS" style="width:100%;border-radius:10px"><figcaption style="font-size:.85rem;margin-top:6px">Drawer open: mini PC above the NAS.</figcaption></figure>
+    </div>
+    <p style="margin-top:12px"><a href="https://github.com/kuenzli03/kuenzli03.github.io/blob/main/guides.md">Read my setup guides for pfSense, TrueNAS, Proxmox, and Active Directory ↗</a></p>
+    <div class="tags"><span class="tag">TrueNAS SCALE — SMB, snapshots, replication</span><span class="tag">AD lab rebuilt — snapshots saved</span><span class="tag">pfSense autostart verified after reboot</span></div>
+  </div>
 
   <div class="card lab-card lab-status">
     <div style="display:flex;justify-content:space-between;gap:10px;align-items:flex-start;flex-wrap:wrap"><h3>Lab Status — December 22, 2026</h3><span class="status status-live">● Completed &amp; verified</span></div>
