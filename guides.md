@@ -16,3 +16,8 @@ DC01 kuenzli.lab, WS01 domain-joined, snapshots.
 - Ubuntu https://ubuntu.com
 - Wazuh https://wazuh.com
 - Docker https://www.docker.com
+
+## Connect
+- LinkedIn https://www.linkedin.com/in/johnathan-kuenzli/
+- Portfolio https://kuenzli03.github.io/
+- CompTIA Network+ earned Oct 2026, Security+ in progress
