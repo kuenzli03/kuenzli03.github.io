@@ -44,3 +44,10 @@ Open source: https://www.proxmox.com
 - Portfolio: https://kuenzli03.github.io/
 - LinkedIn: https://www.linkedin.com/in/johnathan-kuenzli/
 - CompTIA Network+ earned Oct 2026, Security+ in progress
+
+## Future projects (planned)
+- Cisco switching/routing lab: Catalyst switches in the rack plus a Cisco router, VLANs/trunking/inter-VLAN routing, pfSense on Proxmox with dual NICs — CCNA practice.
+- NAS expansion: two drive cages / eight positions plus M.2, then media, photo, backup, and alert services.
+- SIEM pipeline: pfSense/Suricata and AD logs into Wazuh via a syslog collector.
+- Certifications: Security+ in progress, then CySA+, CCNA before April 2028.
+- iPod Classic remod (paused): 4th gen, black housings, Bluetooth, USB-C, flash storage.

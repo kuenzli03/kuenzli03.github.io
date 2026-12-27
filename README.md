@@ -19,3 +19,6 @@ Proxmox VE hosting Kali, Ubuntu, and Metasploitable VMs; pfSense with Suricata (
 ## Connect
 - LinkedIn: https://www.linkedin.com/in/johnathan-kuenzli/
 - Email: johnathan.kuenzli@gmail.com
+
+## Future projects
+Cisco switching/routing lab (VLANs, trunking, pfSense on Proxmox), NAS expansion to eight drives, Wazuh log pipeline, Security+ → CySA+ → CCNA.
