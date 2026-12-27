@@ -50,4 +50,6 @@ Open source: https://www.proxmox.com
 - NAS expansion: two drive cages / eight positions plus M.2, then media, photo, backup, and alert services.
 - SIEM pipeline: pfSense/Suricata and AD logs into Wazuh via a syslog collector.
 - Certifications: Security+ in progress, then CySA+, CCNA before April 2028.
-- iPod Classic remod (paused): 4th gen, black housings, Bluetooth, USB-C, flash storage.
+- iPod Classic remod: 4th gen, black housings, Bluetooth, USB-C, flash storage. Part ordered; next print 3D parts and redo Bluetooth/USB-C soldering.
+
+- NAS front USB adapter ordered from eBay Dec 26, 2026; install/test pending.
