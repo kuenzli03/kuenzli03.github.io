@@ -7,3 +7,12 @@ VM on Lab drive, autostart via Task Scheduler vmrun nogui, LAN 192.168.10.1, Sur
 Mini PC 192.168.10.10, Kali/Ubuntu/Metasploitable VMs, Noctua fans.
 ## Active Directory
 DC01 kuenzli.lab, WS01 domain-joined, snapshots.
+
+## Open Source Links
+- pfSense https://www.pfsense.org
+- TrueNAS https://www.truenas.com
+- Proxmox https://www.proxmox.com
+- Kali https://www.kali.org
+- Ubuntu https://ubuntu.com
+- Wazuh https://wazuh.com
+- Docker https://www.docker.com
