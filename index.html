@@ -718,12 +718,12 @@
     </div>
     <div class="card lab-card">
       <div style="display:flex;justify-content:space-between;gap:10px;align-items:flex-start"><h3>SIEM — Wazuh</h3><span class="status status-live">● Running</span></div>
-      <p>Wazuh security monitoring running in Docker on the Dell Precision 5820 — dashboard, manager, and indexer — with a Windows agent on the Dell reporting in. This is my hands-on SIEM for learning how host telemetry is collected, indexed, and reviewed. Next step: feed the pfSense and Suricata logs into Wazuh and add agents on the other lab machines, so firewall, IDS, and endpoint events land in one place.</p>
+      <p>Wazuh security monitoring running in Docker on the Dell Precision 5820 — dashboard, manager, and indexer — with a Windows agent on the Dell reporting in. This is my hands-on SIEM for learning how host telemetry is collected, indexed, and reviewed. Dec 30, 2026: pfSense syslog now feeds Wazuh — traced a duplicate pfSense VM IP conflict, verified packets with packet capture, fixed the local rule to match filterlog events, and confirmed 187 pfSense alerts in Wazuh. Agents on Dell, Ubuntu, and Kali.</p>
       <div class="tags">
         <span class="tag">Dashboard / manager / indexer in Docker on the Dell</span>
         <span class="tag">Windows agent reporting in</span>
         <span class="tag">Next: pfSense &amp; Suricata log feed</span>
-        <span class="tag">Next: agents on other lab machines</span>
+        <span class="tag">pfSense syslog → Wazuh verified Dec 30</span>
       </div>
     </div>
     <div class="card lab-card">
@@ -868,7 +868,7 @@
   <div class="grid2">
     <div class="card lab-card"><h3>Cisco Switching &amp; Routing Lab</h3><p>Bring the Cisco Catalyst switches already in the rack online with a Cisco router: VLANs, trunking, inter-VLAN routing, and pfSense on the Proxmox host with dual NICs (WAN/LAN) feeding a managed lab switch. Hands-on practice toward the CCNA, which I plan to take before graduating.</p><div class="tags"><span class="tag">Planned</span><span class="tag">VLANs · trunking · routing</span><span class="tag">CCNA practice</span></div></div>
     <div class="card lab-card"><h3>NAS Expansion</h3><p>Drive cage ordered, goal of two cages for eight drive positions matching the HBA, plus the M.2 slot. Then services on top: media/photo apps, workstation backups, and alerts — one at a time, verified as I go.</p><div class="tags"><span class="tag">In progress</span><span class="tag">8-drive goal</span></div></div>
-    <div class="card lab-card"><h3>SIEM &amp; Log Pipeline</h3><p>Feed pfSense/Suricata and Active Directory logs into Wazuh, starting with a syslog collector, so the lab produces the same telemetry a SOC would monitor.</p><div class="tags"><span class="tag">Planned</span><span class="tag">Wazuh · Suricata · AD logs</span></div></div>
+    <div class="card lab-card"><h3>SIEM &amp; Log Pipeline</h3><p>pfSense syslog feeds Wazuh (verified Dec 30, 2026). Next: Suricata and Active Directory logs, so the lab produces the same telemetry a SOC would monitor.</p><div class="tags"><span class="tag">Planned</span><span class="tag">Wazuh · Suricata · AD logs</span></div></div>
     <div class="card lab-card"><h3>iPod Classic Remod</h3><p>Rebuilding a 4th-generation iPod Classic with black housings, Bluetooth, USB-C charging, and flash storage in place of the spinning drive. The part to make it work is ordered; next I will print the 3D parts and redo the soldering for Bluetooth and the USB-C port.</p><div class="tags"><span class="tag">Part ordered</span><span class="tag">Bluetooth · USB-C · flash storage</span></div></div>
     <div class="card lab-card"><h3>Certifications</h3><p>Security+ next, then CySA+, with the CCNA before April 2028 graduation. Network+ is already earned.</p><div class="tags"><span class="tag">Security+ in progress</span><span class="tag">CySA+ · CCNA planned</span></div></div>
   </div>
